@@ -1,0 +1,19 @@
+package org.example.java_web_session14_bai5.model;
+
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@AllArgsConstructor
+@NoArgsConstructor
+@Getter
+@Setter
+public class Wallet {
+    @Id
+    private Long id;
+
+    private double balance;
+}
